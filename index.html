@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FIFA</title>
+    <link rel="icon" type="image" href="./golden-trophy-with-gold-design-it_943194-22929-removebg-preview.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&display=swap" rel="stylesheet">
+    <style>
+        body{
+            background-image: url(https://e0.365dm.com/25/12/2048x1152/skysports-world-cup-trophy_7105535.jpg?20251209123529);
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+        .head{
+            font-family: "Black Ops One", system-ui;
+            font-weight: 400;
+            font-style: normal;
+        }
+        .shp1{
+            width: 300px;
+            height: 400px;
+            background-color: rgb(34, 34, 34, 0.7);
+            position: absolute;
+            top: 200px;
+            left: 50px;
+            border-radius: 50px;
+            box-shadow: rgb(0, 0, 0);
+            box-shadow: 4cm;
+        }
+        .hd1{
+            position: absolute;
+            left: 100px;
+        }
+        .fl1{
+            position: absolute;
+            top: 100px;
+            left: 50px;
+        }
+        .fl1 img{
+            width: 80px;
+            border-radius: 10px;
+        }
+        .fl2{
+            position: absolute;
+            top: 100px;
+            left: 180px;
+        }
+        .fl2 img{
+            width: 70px;
+            border-radius: 10px;
+        }
+        .fl3{
+            position: absolute;
+            top: 200px;
+            left: 55px;
+        }
+        .fl3 img{
+            width: 70px;
+            border-radius: 10px;
+        }
+        .fl4{
+            position: absolute;
+            top: 200px;
+            left: 180px;
+        }
+        .fl4 img{
+            width: 70px;
+            border-radius: 10px;
+        }
+        .bt1{
+            position: absolute;
+            top: 300px;
+            left: 90px;
+        }
+        .shp2{
+            width: 300px;
+            height: 400px;
+            background-color: rgb(34, 34, 34, 0.7);
+            position: absolute;
+            top: 200px;
+            left: 400px;
+            border-radius: 50px;
+        }
+        .hd2{
+            position: absolute;
+            left: 100px;
+        }
+        .fl5{
+            position: absolute;
+            top: 100px;
+            left: 50px;
+        }
+        .fl5 img{
+            width: 80px;
+            border-radius: 10px;
+        }
+        .fl6{
+            position: absolute;
+            top: 100px;
+            left: 180px;
+        }
+        .fl6 img{
+            width: 70px;
+            border-radius: 10px;
+        }
+        .fl7{
+            position: absolute;
+            top: 200px;
+            left: 55px;
+        }
+        .fl7 img{
+            width: 70px;
+            border-radius: 10px;
+        }
+        .fl8{
+            position: absolute;
+            top: 200px;
+            left: 180px;
+        }
+        .fl8 img{
+            width: 70px;
+            border-radius: 10px;
+        }
+        .bt2{
+            position: absolute;
+            top: 300px;
+            left: 90px;
+        }
+        .shp3{
+            width: 300px;
+            height: 400px;
+            background-color: rgba(34, 34, 34, 0.7);
+            position: absolute;
+            top: 200px;
+            left: 750px;
+            border-radius: 50px;
+        }
+        .hd3{
+            position: absolute;
+            left: 100px;
+        }
+        .fl9{
+            position: absolute;
+            top: 100px;
+            left: 50px;
+        }
+        .fl9 img{
+            width: 80px;
+            border-radius: 10px;
+        }
+        .fl10{
+            position: absolute;
+            top: 100px;
+            left: 180px;
+        }
+        .fl10 img{
+            width: 70px;
+            border-radius: 10px;
+        }
+        .fl11{
+            position: absolute;
+            top: 200px;
+            left: 55px;
+        }
+        .fl11 img{
+            width: 70px;
+            border-radius: 10px;
+        }
+        .fl12{
+            position: absolute;
+            top: 200px;
+            left: 180px;
+        }
+        .fl12 img{
+            width: 70px;
+            border-radius: 10px;
+        }
+        .bt3{
+            position: absolute;
+            top: 300px;
+            left: 90px;
+        }
+        .shp4{
+            width: 300px;
+            height: 400px;
+            background-color: rgba(34, 34, 34, 0.7);
+            position: absolute;
+            top: 200px;
+            left: 1100px;
+            border-radius: 50px;
+        }
+        .hd4{
+            position: absolute;
+            left: 100px;
+        }
+        .fl13{
+            position: absolute;
+            top: 100px;
+            left: 50px;
+        }
+        .fl13 img{
+            width: 80px;
+            border-radius: 10px;
+        }
+        .fl14{
+            position: absolute;
+            top: 100px;
+            left: 180px;
+        }
+        .fl14 img{
+            width: 70px;
+            border-radius: 10px;
+        }
+        .fl15{
+            position: absolute;
+            top: 200px;
+            left: 55px;
+        }
+        .fl15 img{
+            width: 70px;
+            border-radius: 10px;
+        }
+        .fl16{
+            position: absolute;
+            top: 200px;
+            left: 180px;
+        }
+        .fl16 img{
+            width: 70px;
+            border-radius: 10px;
+        }
+        .bt4{
+            position: absolute;
+            top: 300px;
+            left: 90px;
+        }
+    </style>
+</head>
+<body>
+    <h1 style="color: white; text-align: center;" class="head">FIFA World Cup 2026</h1>
+    <div class="shp1">
+        <div class="hd1"><h2 style="color: rgb(255, 255, 255);">GROUP A</h2></div>
+        <table>
+            <tr>
+                <th>
+                    <div class="fl1"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Mexico.svg/1280px-Flag_of_Mexico.svg.png"></div>
+                </th>
+                <th>
+                    <div class="fl2"><img src="https://cdn.britannica.com/27/4227-004-32423B42/Flag-South-Africa.jpg"></div>
+                </th>
+            </tr>
+            <tr>
+                <th>
+                    <div class="fl3"><img src="https://asiasociety.org/sites/default/files/styles/1200w/public/K/korean-flag.jpg"></div>
+                </th>
+                <th>
+                    <div class="fl4"><img src="https://upload.wikimedia.org/wikipedia/commons/c/cb/Flag_of_the_Czech_Republic.svg"></div>
+                </th>
+            </tr>
+            <tr aria-colspan="2"> 
+                <div class="bt1"><a href="./groupa.html"><button>MORE DETIALS</button></a></div>
+            </tr>
+        </table>
+    </div>
+
+    <div class="shp2">
+        <div class="hd2"><h2 style="color: white;">GROUP B</h2></div>
+        <table>
+            <tr>
+                <th>
+                    <div class="fl5"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Mexico.svg/1280px-Flag_of_Mexico.svg.png"></div>
+                </th>
+                <th>
+                    <div class="fl6"><img src="https://cdn.britannica.com/27/4227-004-32423B42/Flag-South-Africa.jpg"></div>
+                </th>
+            </tr>
+            <tr>
+                <th>
+                    <div class="fl7"><img src="https://asiasociety.org/sites/default/files/styles/1200w/public/K/korean-flag.jpg"></div>
+                </th>
+                <th>
+                    <div class="fl8"><img src="https://upload.wikimedia.org/wikipedia/commons/c/cb/Flag_of_the_Czech_Republic.svg"></div>
+                </th>
+            </tr>
+            <tr aria-colspan="2"> 
+                <div class="bt2"><a href=""><button>MORE DETIALS</button></a></div>
+            </tr>
+        </table>        
+    </div>
+
+    <div class="shp3">
+        <div class="hd3"><h2 style="color: white;">GROUP C</h2></div>
+        <table>
+            <tr>
+                <th>
+                    <div class="fl9"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Mexico.svg/1280px-Flag_of_Mexico.svg.png"></div>
+                </th>
+                <th>
+                    <div class="fl10"><img src="https://cdn.britannica.com/27/4227-004-32423B42/Flag-South-Africa.jpg"></div>
+                </th>
+            </tr>
+            <tr>
+                <th>
+                    <div class="fl11"><img src="https://asiasociety.org/sites/default/files/styles/1200w/public/K/korean-flag.jpg"></div>
+                </th>
+                <th>
+                    <div class="fl12"><img src="https://upload.wikimedia.org/wikipedia/commons/c/cb/Flag_of_the_Czech_Republic.svg"></div>
+                </th>
+            </tr>
+            <tr aria-colspan="2"> 
+                <div class="bt3"><a href=""><button>MORE DETIALS</button></a></div>
+            </tr>
+        </table> 
+    </div>
+
+    <div class="shp4">
+        <div class="hd4"><h2 style="color: white;">GROUP D</h2></div>
+        <table>
+            <tr>
+                <th>
+                    <div class="fl13"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Mexico.svg/1280px-Flag_of_Mexico.svg.png"></div>
+                </th>
+                <th>
+                    <div class="fl14"><img src="https://cdn.britannica.com/27/4227-004-32423B42/Flag-South-Africa.jpg"></div>
+                </th>
+            </tr>
+            <tr>
+                <th>
+                    <div class="fl15"><img src="https://asiasociety.org/sites/default/files/styles/1200w/public/K/korean-flag.jpg"></div>
+                </th>
+                <th>
+                    <div class="fl16"><img src="https://upload.wikimedia.org/wikipedia/commons/c/cb/Flag_of_the_Czech_Republic.svg"></div>
+                </th>
+            </tr>
+            <tr aria-colspan="2"> 
+                <div class="bt4"><a href=""><button>MORE DETIALS</button></a></div>
+            </tr>
+        </table> 
+    </div>
+    <div>
+        <img src="">
+    </div>
+
+</body>
+</html>
